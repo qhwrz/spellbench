@@ -1,0 +1,3 @@
+.env
+results_*.jsonl
+__pycache__/

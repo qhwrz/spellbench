@@ -1,0 +1,38 @@
+SpellBench 数据体检报告 v2
+========================================
+总数 190 | head 80 (目标85) | tail 80 (目标85) | 不可答 30 (目标30)
+
+【完全重复的问题】0 组
+
+【同页面超过2题】0 个页面
+
+【近似重复（同页问题相似度过高，建议删一换一）】0 组
+【URL 问题】0 条
+
+【可疑 tail（疑似高知名度，建议改 head 或删除）】26 条
+  What was the name of the wand shop Garrick Ollivander operated in Diagon Alley?
+  Into which Hogwarts House was Gregory Goyle Sorted?
+  To which dark organization did Vincent Crabbe's father belong?
+  Which fellow student did Pansy Parkinson date during her time at Hogwarts?
+  What profession did Bill Weasley hold at Gringotts Wizarding Bank?
+  To which country did Charlie Weasley travel after graduating from Hogwarts to study dragons?
+  What valuable heirloom did Mundungus Fletcher steal from Kreacher?
+  With what weapon did the Bloody Baron take his own life after killing Helena Ravenclaw?
+  What was the name of Aragog's wife?
+  What species of magical creature was Buckbeak?
+  What colour were Fawkes the phoenix's eyes?
+  What was the real name of the Grey Lady?
+  What was Nearly Headless Nick's full name?
+  What form does a Boggart take when it is alone in a dark space?
+  What do Dementors feed on and drain from humans?
+  What is the most basic practice required for Occlumency?
+  What is a witch or wizard who can speak Parseltongue called?
+  What plant leaf must be held in the mouth for an entire month as the first step to becoming an Animagus?
+  On what must a caster focus their mind when Apparating?
+  What is the incantation for the Patronus Charm?
+  How did Fawkes help Harry Potter defeat the Basilisk in the Chamber of Secrets?
+  What mode of transport did Mundungus Fletcher ride during the Battle of the Seven Potters?
+  What was Stanley Shunpike's job on the Knight Bus?
+  In which wizarding village was Zonko's Joke Shop located?
+  What kind of magical entity is Peeves at Hogwarts?
+  Who is able to see Thestrals?
