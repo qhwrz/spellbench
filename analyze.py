@@ -9,8 +9,8 @@ SpellBench: summarize judged results into the main results table.
 import json
 from collections import defaultdict
 
-JUDGED_FILE = "judged_closed_glm4plus-qwenjudge.jsonl"
-SUMMARY_FILE = "summary_closed_glm4plus.txt"
+JUDGED_FILE = "judged_rag_glm4plus-qwenjudge.jsonl"
+SUMMARY_FILE = "summary_rag_glm4plus.txt"
 
 MODEL_NAME = "GLM-4-Plus"        # 被测模型名（写进表头）
 CONDITION = "closed_book"         # 实验条件
