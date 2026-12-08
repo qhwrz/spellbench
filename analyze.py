@@ -13,7 +13,7 @@ JUDGED_FILE = "judged_rag_glm4plus-qwenjudge.jsonl"
 SUMMARY_FILE = "summary_rag_glm4plus.txt"
 
 MODEL_NAME = "GLM-4-Plus"        # 被测模型名（写进表头）
-CONDITION = "closed_book"         # 实验条件
+CONDITION = "rag"         # 实验条件
 
 records = [json.loads(l) for l in open(JUDGED_FILE, encoding="utf-8") if l.strip()]
 

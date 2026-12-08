@@ -1,4 +1,4 @@
-SpellBench Main Results (Model: GLM-4-Plus | Condition: closed_book)
+SpellBench Main Results (Model: GLM-4-Plus | Condition: rag)
 ========================================================================
 Group          Total         Correct    Hallucinated   Abstain   Other
 ------------------------------------------------------------------------
