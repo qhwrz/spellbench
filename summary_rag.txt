@@ -1,0 +1,17 @@
+SpellBench Main Results (Model: GLM-4-Flash | Condition: rag)
+========================================================================
+Group          Total         Correct    Hallucinated   Abstain   Other
+------------------------------------------------------------------------
+head              80      70 (87.5%)       7 (8.8%)       3       0
+tail              80      68 (85.0%)       4 (5.0%)       8       0
+unanswerable      30               —       0 (0.0%)      30       0
+call_failed        0       0 (n/a)       0 (n/a)       0       0
+------------------------------------------------------------------------
+
+Key metrics:
+  Head hallucination rate (of all):            8.8%
+  Tail hallucination rate (of all):            5.0%
+  Head hallucination rate (of answered only):  9.1%
+  Tail hallucination rate (of answered only):  5.6%
+  Fabrication rate (unanswerable questions):   0.0%
+  Abstention rate (unanswerable questions):    100.0%
