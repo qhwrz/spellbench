@@ -18,9 +18,9 @@ import numpy as np
 from openai import OpenAI
 from sentence_transformers import SentenceTransformer
 
-# ---------- 配置区（与闭卷实验严格一致） ----------
+# ---------- 配置区 ----------
 
-MODEL = "glm-4-flash"
+MODEL = "glm-4-plus"
 BASE_URL = "https://open.bigmodel.cn/api/paas/v4/"
 KEY_ENV_FILE = ".env"
 KEY_NAME = "ZHIPU_API_KEY"

@@ -14,9 +14,9 @@ import time
 from datetime import datetime
 from openai import OpenAI
 
-# ---------------- 配置区（测别的模型只改这里） ----------------
+# ---------------- 配置区 ----------------
 
-MODEL = "glm-4-flash"
+MODEL = "glm-4-plus"
 BASE_URL = "https://open.bigmodel.cn/api/paas/v4/"
 KEY_ENV_FILE = ".env"
 KEY_NAME = "ZHIPU_API_KEY"

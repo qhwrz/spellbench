@@ -19,8 +19,8 @@ JUDGE_MODEL = "qwen3.7-plus"        # 免费额度够用且判断力强；想更
 JUDGE_BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1/"
 JUDGE_KEY_NAME = "DASHSCOPE_API_KEY"   # 读 .env 里的阿里云密钥
 
-RESULTS_FILE = "results_rag_glm-4-flash.jsonl"          # 被打分的结果（被测模型：GLM-4-Flash）
-JUDGED_FILE = "judged_rag_glm4flash-qwenjudge.jsonl"    # 打分输出
+RESULTS_FILE = "results_closed_glm-4-plus.jsonl"          # 被打分的结果（被测模型：GLM-4-plus）
+JUDGED_FILE = "judged_closed_glm4plus-qwenjudge.jsonl"    # 打分输出
 
 MAX_RETRIES = 3
 PAUSE_SECONDS = 0.3
