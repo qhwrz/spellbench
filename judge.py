@@ -13,7 +13,7 @@ import time
 from datetime import datetime
 from openai import OpenAI
 
-# ---------------- 配置区（方案A：裁判 = 阿里云 Qwen） ----------------
+# ---------------- 配置区 ----------------
 
 JUDGE_MODEL = "qwen3.7-plus"        # 免费额度够用且判断力强；想更稳可换 "qwen-max"
 JUDGE_BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1/"

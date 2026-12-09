@@ -62,7 +62,7 @@ for group in ["head", "tail", "unanswerable", "call_failed"]:
 
 lines.append("-" * 72)
 
-# ---------- 核心衍生指标（报告里的关键句） ----------
+# ---------- 核心衍生指标 ----------
 
 h, t = stats["head"], stats["tail"]
 u = stats["unanswerable"]

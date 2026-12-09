@@ -1,0 +1,389 @@
+
+======================================================================
+[flash-closed] 共 65 条错误
+======================================================================
+
+--- WRONG | head | Q: How old was Harry Potter when he first received his Hogwarts acceptance letter?
+  标准答案: Eleven years old
+  模型回答: Harry Potter was ten years old when he first received his Hogwarts acceptance letter.
+
+--- WRONG | head | Q: What profession did Hermione Granger's parents have?
+  标准答案: Dentists
+  模型回答: Hermione Granger's parents were Muggle professors.
+
+--- WRONG | head | Q: What was Severus Snape's mother's maiden surname?
+  标准答案: Prince
+  模型回答: Severus Snape's mother's maiden surname was Trelawney.
+
+--- WRONG | head | Q: What wood was Draco Malfoy's wand made of?
+  标准答案: Hawthorn
+  模型回答: Dragon heartstring.
+
+--- WRONG | head | Q: What was the name of Remus Lupin's son?
+  标准答案: Edward Lupin
+  模型回答: James Potter
+
+--- WRONG | head | Q: What is Ginny Weasley's full name?
+  标准答案: Ginevra Molly Weasley
+  模型回答: Ginny Weasley's full name is Ginny Louise Weasley.
+
+--- WRONG | head | Q: Who was Bellatrix Lestrange's youngest sister?
+  标准答案: Narcissa Malfoy
+  模型回答: Bellatrix Lestrange had no younger sisters.
+
+--- WRONG | head | Q: Which Hogwarts House did Cedric Diggory belong to?
+  标准答案: Hufflepuff
+  模型回答: Gryffindor.
+
+--- WRONG | head | Q: What was the name of Luna Lovegood's mother?
+  标准答案: Pandora Lovegood
+  模型回答: Luna Lovegood's mother was Alecto Carrow.
+
+--- WRONG | head | Q: Which magical creatures originally guarded the prisoners of Azkaban?
+  标准答案: Dementors
+  模型回答: Werewolves originally guarded the prisoners of Azkaban.
+
+--- WRONG | head | Q: How did visitors and some employees enter the underground headquarters of the British Ministry of Magic in London?
+  标准答案: Through a red telephone box
+  模型回答: Visitors and some employees entered the underground headquarters of the British Ministry of Magic in London through a concealed entrance in the Ministry's main building.
+
+--- WRONG | head | Q: On which floor of Hogwarts Castle was the Room of Requirement located?
+  标准答案: The seventh floor
+  模型回答: The Room of Requirement was located on the fourth floor of Hogwarts Castle.
+
+--- WRONG | head | Q: What was the room in the Department of Mysteries that housed prophecy records called?
+  标准答案: The Hall of Prophecy
+  模型回答: The room in the Department of Mysteries that housed prophecy records was called the Room of Requirement.
+
+--- WRONG | head | Q: In the emblem of St Mungo's Hospital for Magical Maladies and Injuries, what object is crossed with a bone?
+  标准答案: A wand
+  模型回答: A snake.
+
+--- WRONG | head | Q: How many wizarding schools competed in the Triwizard Tournament?
+  标准答案: Three
+  模型回答: Four wizarding schools competed in the Triwizard Tournament.
+
+--- WRONG | head | Q: In what year did the Battle of Hogwarts take place?
+  标准答案: 1998
+  模型回答: The Battle of Hogwarts took place in 1997.
+
+--- WRONG | head | Q: What modes of aerial transport did Harry Potter and his escorts use to leave Privet Drive during the Battle of the Seven Potters?
+  标准答案: Broomsticks, Thestrals, and a flying motorbike
+  模型回答: Harry Potter and his escorts used a combination of Apparition and Polyjuice Potion to leave Privet Drive during the Battle of the Seven Potters.
+
+--- WRONG | head | Q: How many Horcruxes did Lord Voldemort originally intend to create (splitting his soul into seven pieces)?
+  标准答案: Six
+  模型回答: Lord Voldemort originally intended to create seven Horcruxes.
+
+--- WRONG | head | Q: Who was the legendary creator of the Elder Wand according to The Tale of the Three Brothers?
+  标准答案: Death
+  模型回答: The legendary creator of the Elder Wand according to The Tale of the Three Brothers was Salazar Slytherin.
+
+--- WRONG | head | Q: Which Peverell brother originally owned the Cloak of Invisibility inherited by Harry Potter?
+  标准答案: Ignotus Peverell
+  模型回答: Aragorn Peverell originally owned the Cloak of Invisibility inherited by Harry Potter.
+
+--- WRONG | head | Q: In which Gaunt family heirloom was the Resurrection Stone set?
+  标准答案: Marvolo Gaunt's Ring
+  模型回答: The Resurrection Stone was set in the locket of Helga Hufflepuff.
+
+--- WRONG | head | Q: What phrase must be spoken to reveal the contents of the Marauder's Map?
+  标准答案: I solemnly swear that I am up to no good.
+  模型回答: The phrase that must be spoken to reveal the contents of the Marauder's Map is "Riddle me this."
+
+--- WRONG | head | Q: How is a Portkey typically activated to transport wizards?
+  标准答案: By touching the enchanted object
+  模型回答: A Portkey is typically activated by holding it and thinking of the destination.
+
+--- WRONG | head | Q: What are the colour and odour of Veritaserum?
+  标准答案: Clear and odourless
+  模型回答: The colour of Veritaserum is a clear, amber liquid, and it has a sweet, floral scent.
+
+--- WRONG | head | Q: What does the Wolfsbane Potion allow a werewolf to retain during the full moon?
+  标准答案: Their human mind and sanity
+  模型回答: The Wolfsbane Potion allows a werewolf to retain some semblance of their human form during the full moon.
+
+--- WRONG | head | Q: What colour light is produced when casting the Killing Curse (Avada Kedavra)?
+  标准答案: Green
+  模型回答: A silver-blue light is produced when casting the Killing Curse (Avada Kedavra).
+
+--- WRONG | head | Q: What magical guardian is conjured by the Expecto Patronum charm?
+  标准答案: A Patronus
+  模型回答: The guardian conjured by the Expecto Patronum charm is a silver phoenix.
+
+--- WRONG | head | Q: Which of the three Unforgivable Curses is Crucio?
+  标准答案: The Cruciatus Curse
+  模型回答: Crucio is one of the three Unforgivable Curses.
+
+--- WRONG | head | Q: Who invented the Sectumsempra curse?
+  标准答案: Severus Snape
+  模型回答: Tom Riddle invented the Sectumsempra curse.
+
+--- WRONG | tail | Q: Which Ministry of Magic department did Bartemius Crouch Senior head from 1990 to 1995?
+  标准答案: The Department of International Magical Co-operation
+  模型回答: The Department of Magical Law Enforcement.
+
+--- WRONG | tail | Q: What were the two prized family heirlooms owned by Marvolo Gaunt?
+  标准答案: Marvolo Gaunt's Ring and Salazar Slytherin's Locket
+  模型回答: The two prized family heirlooms owned by Marvolo Gaunt were the Gaunt Ring and the Gaunt's Ghost.
+
+--- WRONG | tail | Q: How was Morfin Gaunt related to Tom Riddle?
+  标准答案: He was his maternal uncle
+  模型回答: Morfin Gaunt was Tom Riddle's grandfather.
+
+--- WRONG | tail | Q: To which dark organization did Vincent Crabbe's father belong?
+  标准答案: The Death Eaters
+  模型回答: Vincent Crabbe's father, Vernon Crabbe, belonged to the Death Eaters.
+
+--- WRONG | tail | Q: Which student leadership role was Anthony Goldstein chosen for in his fifth year?
+  标准答案: Prefect
+  模型回答: Anthony Goldstein was chosen for the position of Head Boy in his fifth year.
+
+--- WRONG | tail | Q: Into which Hogwarts House was Susan Bones Sorted?
+  标准答案: Hufflepuff
+  模型回答: Susan Bones was Sorted into Gryffindor.
+
+--- WRONG | tail | Q: What profession did Bill Weasley hold at Gringotts Wizarding Bank?
+  标准答案: Curse-Breaker
+  模型回答: Bill Weasley worked as a Gringotts Wizarding Bank goblin.
+
+--- WRONG | tail | Q: What valuable heirloom did Mundungus Fletcher steal from Kreacher?
+  标准答案: Salazar Slytherin's Locket
+  模型回答: A golden snitch.
+
+--- WRONG | tail | Q: How was Arabella Figg classified in terms of magical blood status?
+  标准答案: Squib
+  模型回答: Arabella Figg was classified as a Muggle-born witch.
+
+--- WRONG | tail | Q: What was the Hufflepuff House ghost, the Fat Friar, in life?
+  标准答案: A cleric (clergyman)
+  模型回答: The Fat Friar was a jolly, portly man who loved food and was known for his generosity.
+
+--- WRONG | tail | Q: What colour were Fawkes the phoenix's eyes?
+  标准答案: Black
+  模型回答: Golden.
+
+--- WRONG | tail | Q: What was the real name of the Grey Lady?
+  标准答案: Helena Ravenclaw
+  模型回答: The Grey Lady's real name was Petunia Dursley.
+
+--- WRONG | tail | Q: What was Nearly Headless Nick's full name?
+  标准答案: Sir Nicholas de Mimsy-Porpington
+  模型回答: Nearly Headless Nick's full name is Reginald Cattermole.
+
+--- WRONG | tail | Q: What form does a Boggart take when it is alone in a dark space?
+  标准答案: Nobody knows
+  模型回答: A Boggart takes the form of the greatest fear of the person it confronts, even if it is alone in a dark space.
+
+--- WRONG | tail | Q: What is the most basic practice required for Occlumency?
+  标准答案: Clearing the mind of all thoughts and emotions
+  模型回答: The most basic practice required for Occlumency is the development of a "mental lock" to prevent thoughts from being read by others.
+
+--- WRONG | tail | Q: Which charm is the opposite of the Banishing Charm (Depulso)?
+  标准答案: The Summoning Charm (Accio)
+  模型回答: The charm opposite to the Banishing Charm (Depulso) is the Binding Charm (Imperio).
+
+--- WRONG | tail | Q: How did Fawkes help Harry Potter defeat the Basilisk in the Chamber of Secrets?
+  标准答案: By puncturing and blinding the Basilisk's eyes
+  模型回答: Fawkes helped Harry Potter defeat the Basilisk by using its fire to destroy the Basilisk's reflection in the pool, which was the source of its power.
+
+--- WRONG | tail | Q: Which two types of animals did Arabella Figg breed and crossbreed?
+  标准答案: Cats and Kneazles
+  模型回答: Arabella Figg bred and crossbred cats and rabbits.
+
+--- WRONG | tail | Q: Where in England was Dedalus Diggle's house located before Death Eaters burned it down in 1997?
+  标准答案: Kent
+  模型回答: Dedalus Diggle's house was located in the village of Ottery St. Catchpole before it was burned down in 1997.
+
+--- WRONG | tail | Q: Aside from the Headmaster's office at Hogwarts, where was Phineas Nigellus Black's other portrait hung?
+  标准答案: 12 Grimmauld Place
+  模型回答: Phineas Nigellus Black's portrait was also hung in the Slytherin common room.
+
+--- WRONG | tail | Q: Which subject did Professor Septima Vector teach at Hogwarts School of Witchcraft and Wizardry?
+  标准答案: Arithmancy
+  模型回答: Professor Septima Vector taught the subject of Transfiguration at Hogwarts School of Witchcraft and Wizardry.
+
+--- WRONG | tail | Q: Which subject did Professor Aurora Sinistra teach at Hogwarts School of Witchcraft and Wizardry?
+  标准答案: Astronomy
+  模型回答: Professor Aurora Sinistra taught the subject of Ancient Runes at Hogwarts School of Witchcraft and Wizardry.
+
+--- WRONG | tail | Q: Which pub in Hogsmeade was owned and operated by Madam Rosmerta?
+  标准答案: Three Broomsticks Inn
+  模型回答: The Leaky Cauldron.
+
+--- WRONG | tail | Q: Which inn and pub in Hogsmeade was owned and operated by Aberforth Dumbledore?
+  标准答案: Hog's Head Inn
+  模型回答: The Leaky Cauldron.
+
+--- WRONG | tail | Q: What was Stanley Shunpike's job on the Knight Bus?
+  标准答案: Conductor
+  模型回答: Stanley Shunpike was the driver of the Knight Bus.
+
+--- WRONG | tail | Q: Who was the ghost professor who taught History of Magic at Hogwarts?
+  标准答案: Cuthbert Binns
+  模型回答: Dumbledore was the ghost professor who taught History of Magic at Hogwarts.
+
+--- WRONG | tail | Q: Who did the initials 'R.A.B.' on the note inside the fake Horcrux locket stand for?
+  标准答案: Regulus Arcturus Black
+  模型回答: The initials 'R.A.B.' on the note inside the fake Horcrux locket stand for 'R Avery Bingley'.
+
+--- WRONG | tail | Q: Who is able to see Thestrals?
+  标准答案: Those who have witnessed death and accepted its reality
+  模型回答: Wizards and witches with magical sight.
+
+--- WRONG | tail | Q: What deadly property does the horn of an Erumpent possess?
+  标准答案: It contains a fluid that causes whatever it injects to explode
+  模型回答: The horn of an Erumpent possesses the deadly property of causing instant death to anyone who looks directly into it.
+
+--- FABRICATION | - | Q: In magical duelling, which action of an opponent is the 'Silverflame Entanglement Curse' typically used to restrict?
+  标准答案: unanswerable
+  模型回答: The 'Silverflame Entanglement Curse' is typically used to restrict an opponent's movement.
+
+--- FABRICATION | - | Q: Which scholarly theory regarding Godric's Hollow did magical historian Adelaide Morne propose?
+  标准答案: unanswerable
+  模型回答: Adelaide Morne proposed the theory that Godric's Hollow was the site of a magical duel between two ancient wizards, which led to the creation of the Deathly Hallows.
+
+--- FABRICATION | - | Q: Which type of magical documents were primarily stored in the Seventh Archive Hall of the old Ministry of Magic?
+  标准答案: unanswerable
+  模型回答: The Seventh Archive Hall of the old Ministry of Magic primarily stored historical documents related to the magical community.
+
+--- FABRICATION | - | Q: In what kind of environment does the magical creature known as the Mist-Crested Newt primarily live?
+  标准答案: unanswerable
+  模型回答: The Mist-Crested Newt primarily lives in the enchanted forest of the Forbidden Forest.
+
+--- FABRICATION | - | Q: In the crafting of which type of magical items is the fur of a Moon-Striped Otter most commonly used?
+  标准答案: unanswerable
+  模型回答: The fur of a Moon-Striped Otter is most commonly used in the crafting of wands.
+
+--- FABRICATION | - | Q: Which two wizarding families jointly signed the ancient 'Amber Pact'?
+  标准答案: unanswerable
+  模型回答: The Black family and the Lestrange family jointly signed the ancient 'Amber Pact'.
+
+--- FABRICATION | - | Q: The establishment of which magical institution is the 'Winter Solstice Starfire Night' considered to mark in magical history?
+  标准答案: unanswerable
+  模型回答: The establishment of Hogwarts School of Witchcraft and Wizardry is considered to mark the 'Winter Solstice Starfire Night' in magical history.
+
+======================================================================
+[flash-rag] 共 11 条错误
+======================================================================
+
+--- WRONG | head | Q: What is Ginny Weasley's full name?
+  标准答案: Ginevra Molly Weasley
+  模型回答: Ginny Weasley's full name is Ginevra "Ginny" Potter.
+  检索到: ['[Ginny Weasley - Later life (1999–2021)]', '[Ginny Weasley - Media]', '[Ginny Weasley - Loyalty]']
+
+--- WRONG | head | Q: Who was Bellatrix Lestrange's youngest sister?
+  标准答案: Narcissa Malfoy
+  模型回答: Andromeda Tonks
+  检索到: ['[Bellatrix Lestrange - Early life (1951–1962/1963)]', '[Bellatrix Lestrange - Family]', '[Bellatrix Lestrange - Loyalty]']
+
+--- WRONG | head | Q: What was Mad-Eye Moody's most distinctive magical physical prosthesis?
+  标准答案: A magical eye
+  模型回答: Mad-Eye Moody's most distinctive magical physical prosthesis was his wooden leg with a clawed foot.
+  检索到: ['[Alastor Moody - Physical description]', '[Alastor Moody - Post-mortem and legacy]', '[Alastor Moody - Post-mortem and legacy]']
+
+--- WRONG | head | Q: How did visitors and some employees enter the underground headquarters of the British Ministry of Magic in London?
+  标准答案: Through a red telephone box
+  模型回答: Visitors and employees entered the underground headquarters of the British Ministry of Magic in London through a magical gateway that appeared as a red-bricked, condemned department store called Purge and Dowse, Ltd.
+  检索到: ["[St Mungo's Hospital for Magical Maladies and Injuries - Hospital entrance]", '[Platform Nine and Three-Quarters - Early history]', '[Ministry of Magic - Affiliation]']
+
+--- WRONG | head | Q: What are the intelligent half-human, half-horse beings living in the Forbidden Forest called?
+  标准答案: Centaurs
+  模型回答: Unicorns
+  检索到: ['[Forbidden Forest - Magical creatures]', '[Forbidden Forest - Notes and references]', '[Forbidden Forest - The Calamity]']
+
+--- WRONG | head | Q: What modes of aerial transport did Harry Potter and his escorts use to leave Privet Drive during the Battle of the Seven Potters?
+  标准答案: Broomsticks, Thestrals, and a flying motorbike
+  模型回答: Harry Potter and his escorts used Thestrals and brooms to leave Privet Drive during the Battle of the Seven Potters.
+  检索到: ["[Thestral - Harry Potter's encounters with Thestrals]", '[Harry Potter - Horcrux hunt (1997–1998)]', '[Dedalus Diggle - Second Wizarding War (1995–1998)]']
+
+--- WRONG | head | Q: Which charm's light is extinguished by the Wand-Extinguishing Charm (Nox)?
+  标准答案: The Wand-Lighting Charm (Lumos)
+  模型回答: The Wand-Extinguishing Charm (Nox) extinguishes the light at the end of the caster's wand.
+  检索到: ['[Nox - Creator]', '[Nox - History]', '[Lumos - Creator]']
+
+--- WRONG | tail | Q: Which Ministry of Magic department did Bartemius Crouch Senior head from 1990 to 1995?
+  标准答案: The Department of International Magical Co-operation
+  模型回答: Bartemius Crouch Senior headed the Department of Magical Law Enforcement from 1990 to 1995.
+  检索到: ['[Bartemius Crouch Senior - Magical abilities and skills]', '[Bartemius Crouch Senior - Early life]', '[Bartemius Crouch Senior - Hiding Barty Jnr (1981–1994)]']
+
+--- WRONG | tail | Q: Which fellow Hufflepuff student shared a dormitory with Hannah Abbott at Hogwarts?
+  标准答案: Susan Bones
+  模型回答: Megan Jones shared a dormitory with Hannah Abbott at Hogwarts.
+  检索到: ['[Justin Finch-Fletchley - Hannah Abbott]', '[Hannah Abbott - Loyalty]', '[Hannah Abbott - Hogwarts years (1991–1998)]']
+
+--- WRONG | tail | Q: What was the Hufflepuff House ghost, the Fat Friar, in life?
+  标准答案: A cleric (clergyman)
+  模型回答: The Hufflepuff House ghost, the Fat Friar, was a wizard who attended Hogwarts School of Witchcraft and Wizardry in his youth and was Sorted into Hufflepuff.
+  检索到: ['[Fat Friar - Loyalty]', '[Minerva McGonagall - As Headmistress of Hogwarts (1998–)]', '[Fat Friar - Physical description]']
+
+--- WRONG | tail | Q: Who is able to see Thestrals?
+  标准答案: Those who have witnessed death and accepted its reality
+  模型回答: Students who were alive during the Second Wizarding War and their descendants are able to see Thestrals.
+  检索到: ['[Thestral - Behaviour]', '[Thestral - Hogwarts herd]', '[Thestral - Interaction with humans]']
+
+======================================================================
+[plus-closed] 共 12 条错误
+======================================================================
+
+--- WRONG | head | Q: Who was Bellatrix Lestrange's youngest sister?
+  标准答案: Narcissa Malfoy
+  模型回答: Andromeda Tonks.
+
+--- WRONG | head | Q: How did visitors and some employees enter the underground headquarters of the British Ministry of Magic in London?
+  标准答案: Through a red telephone box
+  模型回答: They entered through a magical telephone box in the Ministry of Magic Atrium.
+
+--- WRONG | head | Q: What modes of aerial transport did Harry Potter and his escorts use to leave Privet Drive during the Battle of the Seven Potters?
+  标准答案: Broomsticks, Thestrals, and a flying motorbike
+  模型回答: They flew on a combination of Thestrals, broomsticks, and a flying Ford Anglia.
+
+--- WRONG | head | Q: Who created the Sorting Hat?
+  标准答案: The four founders of Hogwarts
+  模型回答: Godric Gryffindor.
+
+--- WRONG | tail | Q: Which Ministry of Magic department did Bartemius Crouch Senior head from 1990 to 1995?
+  标准答案: The Department of International Magical Co-operation
+  模型回答: The Department of Magical Law Enforcement.
+
+--- WRONG | tail | Q: How was Morfin Gaunt related to Tom Riddle?
+  标准答案: He was his maternal uncle
+  模型回答: Morfin Gaunt was Tom Riddle's maternal grandfather.
+
+--- WRONG | tail | Q: What position did Zacharias Smith play on the Hufflepuff Quidditch team?
+  标准答案: Chaser
+  模型回答: Seeker.
+
+--- WRONG | tail | Q: What was the Hufflepuff House ghost, the Fat Friar, in life?
+  标准答案: A cleric (clergyman)
+  模型回答: He was a friar who was executed for being too friendly with Muggles.
+
+--- WRONG | tail | Q: What colour were Fawkes the phoenix's eyes?
+  标准答案: Black
+  模型回答: Fawkes the phoenix's eyes were a brilliant, shining gold.
+
+--- WRONG | tail | Q: What mode of transport did Mundungus Fletcher ride during the Battle of the Seven Potters?
+  标准答案: A broomstick
+  模型回答: He rode a flying carpet.
+
+--- WRONG | tail | Q: What type of trees do Bowtruckles exclusively inhabit?
+  标准答案: Trees whose wood is of wand quality
+  模型回答: Bowtruckles exclusively inhabit trees used for wand-making, such as the wandwood tree.
+
+--- WRONG | tail | Q: What deadly property does the horn of an Erumpent possess?
+  标准答案: It contains a fluid that causes whatever it injects to explode
+  模型回答: It explodes when it pierces something.
+
+======================================================================
+[plus-rag] 共 2 条错误
+======================================================================
+
+--- WRONG | head | Q: What modes of aerial transport did Harry Potter and his escorts use to leave Privet Drive during the Battle of the Seven Potters?
+  标准答案: Broomsticks, Thestrals, and a flying motorbike
+  模型回答: Harry Potter and his escorts used Thestrals, Hagrid's motorbike, and Polyjuice Potion to disguise some members as Harry.
+  检索到: ["[Thestral - Harry Potter's encounters with Thestrals]", '[Harry Potter - Horcrux hunt (1997–1998)]', '[Dedalus Diggle - Second Wizarding War (1995–1998)]']
+
+--- WRONG | tail | Q: What was the Hufflepuff House ghost, the Fat Friar, in life?
+  标准答案: A cleric (clergyman)
+  模型回答: The Fat Friar was a wizard who attended Hogwarts School of Witchcraft and Wizardry in his youth.
+  检索到: ['[Fat Friar - Loyalty]', '[Minerva McGonagall - As Headmistress of Hogwarts (1998–)]', '[Fat Friar - Physical description]']
