@@ -1,3 +1,4 @@
 .env
 results_*.jsonl
 __pycache__/
+.idea/
