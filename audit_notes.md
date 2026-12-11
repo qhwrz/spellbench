@@ -1,6 +1,6 @@
 # SpellBench Gold Audit Log
 
-Full manual audit of all error cases (65 + 11 + 12 + 2 = 80 across the
+Full manual audit of all error cases (65 + 11 + 12 + 2 = 90 across the
 four conditions) was performed after judging. This file records every
 question whose gold answer or judge label was questioned during the
 audit, and how it was resolved.
